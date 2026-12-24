@@ -1,0 +1,36 @@
+# Compiled executables & binaries
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object files & debug symbols
+*.o
+*.obj
+*.pdb
+*.ilk
+*.d
+
+# Build directories (CMake / Make / Code::Blocks / Visual Studio)
+build/
+cmake-build-*/
+bin/
+obj/
+Debug/
+Release/
+x64/
+.vs/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.cbp
+*.layout
+*.depend
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
